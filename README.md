@@ -49,6 +49,7 @@
 - [PaskSoftware](https://pasksoftware.com/)
 - [PulseMark](https://pulsemark.ai)
 - [Open Source Analytics](https://opensource-analytics.com)
+- [PastAGI](https://pastagi.com/engineering/) - Engineering deep dives on AI serving, evals, and prompt systems.
 
 ## Contribution
 
