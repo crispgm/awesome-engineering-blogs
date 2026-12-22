@@ -50,6 +50,7 @@
 - [PulseMark](https://pulsemark.ai)
 - [Open Source Analytics](https://opensource-analytics.com)
 - [PastAGI](https://pastagi.com/engineering/) - Engineering deep dives on AI serving, evals, and prompt systems.
+- [ScrapingRabbit Blog](https://scrapingrabbit.com/blog) - Web data API tutorials with code, and studies based on our own measurements.
 
 ## Contribution
 
