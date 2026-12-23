@@ -51,6 +51,7 @@
 - [PastAGI](https://pastagi.com/engineering/) - Engineering deep dives on AI serving, evals, and prompt systems.
 - [ScrapingRabbit Blog](https://scrapingrabbit.com/blog) - Web data API tutorials with code, and studies based on our own measurements.
 -  [Cloudflare Blog](https://blog.cloudflare.com/) - Engineering posts on networking, security, and performance. 
+- [Depot Blog](https://depot.dev/blog) - Engineering posts on Docker builds, BuildKit, GitHub Actions, and CI.
 
 ## Contribution
 
