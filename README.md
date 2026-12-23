@@ -44,6 +44,7 @@
 - [DoorDash Engineering](https://doordash.engineering/)
 - [Platform Engineering Blog](https://platformengineering.org/blog)
 - [Pulumi Blog](https://www.pulumi.com/blog/)
+- [Speedscale Engineering](https://speedscale.com/blog/) - Experiments with recorded traffic, API compatibility and testing changes to production services.
 - [Apartment 304 Engineering Blog](https://blog.apartment304.com/)
 - [PaskSoftware](https://pasksoftware.com/)
 - [PulseMark](https://pulsemark.ai)
