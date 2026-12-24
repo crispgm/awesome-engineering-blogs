@@ -53,6 +53,7 @@
 - [ScrapingRabbit Blog](https://scrapingrabbit.com/blog) - Web data API tutorials with code, and studies based on our own measurements.
 -  [Cloudflare Blog](https://blog.cloudflare.com/) - Engineering posts on networking, security, and performance. 
 - [Depot Blog](https://depot.dev/blog) - Engineering posts on Docker builds, BuildKit, GitHub Actions, and CI.
+- [DiMing's Blog](https://hi.superai.sbs/blog/) - Personal blog by an independent developer on AI tools, LLM APIs and indie product engineering (in Chinese), plus a daily AI briefing.
 
 ## Contribution
 
