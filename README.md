@@ -53,6 +53,7 @@
 - [ScrapingRabbit Blog](https://scrapingrabbit.com/blog) - Web data API tutorials with code, and studies based on our own measurements.
 -  [Cloudflare Blog](https://blog.cloudflare.com/) - Engineering posts on networking, security, and performance. 
 - [Depot Blog](https://depot.dev/blog) - Engineering posts on Docker builds, BuildKit, GitHub Actions, and CI.
+- [Lynx Tech Blog](https://blog.lynxflow.co/en/) - Bilingual AI engineering, LLM releases, open-source developer tools, and deep-research benchmarks.
 
 ## Contribution
 
