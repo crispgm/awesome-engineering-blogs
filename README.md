@@ -54,6 +54,7 @@
 -  [Cloudflare Blog](https://blog.cloudflare.com/) - Engineering posts on networking, security, and performance. 
 - [Depot Blog](https://depot.dev/blog) - Engineering posts on Docker builds, BuildKit, GitHub Actions, and CI.
 - [Lynx Tech Blog](https://blog.lynxflow.co/en/) - Bilingual AI engineering, LLM releases, open-source developer tools, and deep-research benchmarks.
+- [Zipline Blog](https://zipline.fast/blog) - Engineering posts on GitHub Actions and CI performance, with the numbers and how they were measured.
 
 ## Contribution
 
