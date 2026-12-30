@@ -2,8 +2,10 @@
 
 ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
 
-- [Engineering Blog | Facebook Code](https://code.facebook.com/posts)
-- [Engineering | Twitter Blogs](https://blog.twitter.com/engineering)
+## Company Blogs
+
+- [Engineering at Meta](https://engineering.fb.com/)
+- [Engineering | How we build and scale X](https://blog.x.com/en/engineering)
 - [Google Developers Blog](https://developers.googleblog.com/)
 - [Google Research Blog](https://research.googleblog.com/)
 - [Instagram Engineering](https://engineering.instagram.com/@InstagramEng)
@@ -51,15 +53,20 @@
 - [Open Source Analytics](https://opensource-analytics.com)
 - [PastAGI](https://pastagi.com/engineering/) - Engineering deep dives on AI serving, evals, and prompt systems.
 - [ScrapingRabbit Blog](https://scrapingrabbit.com/blog) - Web data API tutorials with code, and studies based on our own measurements.
--  [Cloudflare Blog](https://blog.cloudflare.com/) - Engineering posts on networking, security, and performance. 
+-  [Cloudflare Blog](https://blog.cloudflare.com/) - Engineering posts on networking, security, and performance.
 - [Depot Blog](https://depot.dev/blog) - Engineering posts on Docker builds, BuildKit, GitHub Actions, and CI.
 - [Lynx Tech Blog](https://blog.lynxflow.co/en/) - Bilingual AI engineering, LLM releases, open-source developer tools, and deep-research benchmarks.
 - [Zipline Blog](https://zipline.fast/blog) - Engineering posts on GitHub Actions and CI performance, with the numbers and how they were measured.
 
+## Personal Blogs
+
+- [Julia Evans](https://jvns.ca/)
+- [Brendan Gregg](https://www.brendangregg.com/blog/)
+
 ## Contribution
 
-New entries are welcome with PR or in Issues.
+New company and personal engineering blog entries are welcome with PR or in Issues.
 
 ## License
 
-[CC-BY](http://creativecommons.org/licenses/by/4.0/) 
+[CC-BY](http://creativecommons.org/licenses/by/4.0/)
