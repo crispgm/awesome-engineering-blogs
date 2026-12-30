@@ -64,6 +64,7 @@
 
 - [Brendan Gregg](https://www.brendangregg.com/blog/)
 - [Julia Evans](https://jvns.ca/)
+- [Kartik Jain](https://jkartik.in/blog/)
 - [PaskSoftware](https://pasksoftware.com/)
 
 ## Contribution
