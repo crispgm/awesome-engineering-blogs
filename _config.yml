@@ -1,0 +1,10 @@
+url: https://crispgm.github.io
+baseurl: /awesome-engineering-blogs
+remote_theme: crispgm/black-white-blue@master
+plugins:
+  - jekyll-remote-theme
+project:
+  name: Awesome Engineering Blogs
+  repo: crispgm/awesome-engineering-blogs
+  author: Awesome Engineering Blogs contributors
+  author_link: https://github.com/crispgm/awesome-engineering-blogs/graphs/contributors
