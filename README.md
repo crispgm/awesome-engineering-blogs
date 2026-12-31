@@ -58,6 +58,7 @@
 - [Open Source Analytics](https://opensource-analytics.com/blog/)
 - [Platform Engineering Blog](https://platformengineering.org/blog)
 - [PulseMark](https://pulsemark.ai)
+- [The Late Edition](https://lidnight.app/en/intel/) - Primary-source changelog and breaking-change tracker for AI coding CLIs, model APIs, and developer tools.
 - [Weave Intelligence Blog](https://weaveintelligence.io/blog)
 
 ## Personal Blogs
