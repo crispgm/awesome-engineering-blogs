@@ -64,6 +64,7 @@
 ## Personal Blogs
 - [Aliasgar](https://www.imalibtw.in/writing)
 - [Brendan Gregg](https://www.brendangregg.com/blog/)
+-  [DiMing's Blog](https://dpeakm.com/) - Personal blog by an independent developer on AI tools, LLM APIs and indie product engineering (in Chinese), plus a daily AI briefing.
 - [Julia Evans](https://jvns.ca/)
 - [Kartik Jain](https://jkartik.in/blog/)
 - [PaskSoftware](https://pasksoftware.com/)
